@@ -2,6 +2,8 @@
 
 # agent-eval-bench
 
+By [Zoeb Nomi](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-eval-bench), AI product manager. Measure a tool-calling support agent before and after guardrails: 50 seeded clients, two judge families, a 200-conversation dataset. More of his public eval work is at [zoebnomi.com](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-eval-bench).
+
 ## Try it
 
 Offline, no API key, about a minute:
